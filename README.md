@@ -9,21 +9,19 @@ El proyecto incluye pipelines para:
 - **ETL Pipelines**: Extracción, transformación y carga de datos
 - **Configuración Docker**: Entorno completo con Docker Compose
 
-
-
 ## 🛠️ Tecnologías Utilizadas
 
 - **Apache Airflow 3.0.0**: Orquestador de pipelines
 - **PostgreSQL 13**: Base de datos principal
 - **Docker & Docker Compose**: Contenedorización
 - **Python 3.12**: Lenguaje de programación
-- **Power bi**:Reporte final
+- **Power BI**: Reporte final
 
 ## 🐳 Servicios Docker
 
 El proyecto incluye los siguientes servicios:
 
-- **postgres**: Base de datos PostgreSQL (puerto 5432)
+- **postgres**: Base de datos PostgreSQL (puerto 5433)
 - **airflow-apiserver**: API Server de Airflow (puerto 8081)
 - **airflow-scheduler**: Programador de tareas
 - **airflow-dag-processor**: Procesador de DAGs
@@ -39,6 +37,12 @@ El proyecto incluye los siguientes servicios:
 - Al menos 2 CPUs disponibles
 
 ### Instalación y Ejecución
+
+1. **Clonar el repositorio**:
+   ```bash
+   git clone https://github.com/1995-acuna/Airflow.git
+   cd Airflow
+   ```
 
 2. **Levantar los servicios**:
    ```bash
@@ -93,8 +97,7 @@ El proyecto utiliza las siguientes variables principales:
 ### Base de Datos
 
 - **Host**: localhost
-- **Puerto**: 5432
+- **Puerto**: 5433
 - **Base de datos**: airflow
 - **Usuario**: airflow
 - **Contraseña**: airflow
-
